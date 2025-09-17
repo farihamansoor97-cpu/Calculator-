@@ -5,10 +5,11 @@ This Python program takes two numbers as input from the user and prints their su
 It is one of my beginner practice programs for learning basic input, variables, and arithmetic operations in Python.
 
 💻 Code Example
-python```
-num1 = int(input("Enter Num 1: "))  
-num2 = int(input("Enter Num 2: "))  
-num3 = num1 + num2  
+
+```python
+num1 = int(input("Enter Num 1: "))
+num2 = int(input("Enter Num 2: "))
+num3 = num1 + num2
 print(f"Sum = {num3}")
 ```
 
